@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'core/theme/app_theme.dart';
-import 'features/cards/presentation/pages/card_detail_page.dart';
+import 'features/dashboard/presentation/pages/dashboard_page.dart';
 
 /// Widget racine de l'application.
 ///
@@ -21,8 +21,8 @@ class PopoKexApp extends ConsumerWidget {
       themeMode: ThemeMode.dark,
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,
-      // Écran d'accueil temporaire : détail d'une carte de démonstration.
-      home: const CardDetailPage(cardId: 'swsh4-25'),
+      // Écran d'accueil : le Dashboard (hub principal).
+      home: const DashboardPage(),
     );
   }
 }
